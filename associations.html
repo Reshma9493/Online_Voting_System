@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Associations - Simply Voting</title>
+
+<style>
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #eef2f7;
+}
+
+/* Header */
+header {
+    background: white;
+    padding: 18px 0;
+    border-bottom: 1px solid #ccc;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.logo-blue {
+    color: #0066ff;
+}
+
+.logo-orange {
+    color: #ff7a00;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8%;
+    flex-wrap: wrap;
+}
+
+.hero div {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero span {
+    color: #0066ff;
+}
+
+.hero p {
+    color: #444;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn-primary {
+    background: #0066ff;
+    color: white;
+    font-weight: 600;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Hero Image */
+.hero img {
+    max-width: 100%;
+    height: auto;
+    flex: 1;
+    min-width: 280px;
+    margin-top: 20px;
+}
+
+/* Info Section */
+.info-section {
+    background: white;
+    padding: 50px 8%;
+    margin: 40px auto;
+    border-radius: 12px;
+    max-width: 1000px;
+}
+
+.info-section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.info-section p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .hero {
+        padding: 40px 6%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .info-section {
+        padding: 40px 6%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero img {
+        margin-top: 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .btn-primary {
+        padding: 10px 18px;
+        font-size: 15px;
+    }
+
+    .info-section h2 {
+        font-size: 26px;
+    }
+
+    .info-section p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .info-section h2 {
+        font-size: 22px;
+    }
+
+    .info-section p {
+        font-size: 14px;
+    }
+
+    .btn-primary {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="nav-container">
+        <div class="logo">
+            <span class="logo-blue">Simply</span><span class="logo-orange">Voting</span>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Online Voting for <span>Associations</span></h1>
+        <p>
+            From professional associations to non-profit groups, online voting ensures
+            smooth, transparent, and secure election results.
+        </p>
+        <a href="online_voting.html" class="btn-primary">Try a Free Demo</a>
+    </div>
+
+    <img src="https://www.simplyvoting.com/wp-content/uploads/2025/04/Managed-Election-2.png.webp" alt="Online Voting Image">
+</section>
+
+<div class="info-section">
+    <h2>Why Associations Trust Us</h2>
+    <p>
+        Associations conduct important elections such as board members, committee selections,
+        policy voting, and annual general meeting decisions.
+    </p>
+
+    <p>
+        Our system provides dependable authentication, secure vote encryption, and easy reporting—
+        perfect for associations of all sizes.
+    </p>
+</div>
+
+</body>
+</html>

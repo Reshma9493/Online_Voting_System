@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colleges & Schools - Simply Voting</title>
+
+<style>
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #f6f8fc;
+}
+
+/* Header */
+header {
+    background: white;
+    padding: 18px 0;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.logo-blue {
+    color: #0066ff;
+}
+
+.logo-orange {
+    color: #ff7a00;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8%;
+    flex-wrap: wrap;
+}
+
+.hero-left {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-left h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-left span {
+    color: #0066ff;
+}
+
+.hero-left p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #0066ff;
+    padding: 12px 22px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Hero Image */
+.hero img {
+    flex: 1;
+    min-width: 280px;
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
+
+/* Content Section */
+.content {
+    background: white;
+    margin: 30px 8%;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 1000px;
+}
+
+.content h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .hero {
+        padding: 40px 6%;
+    }
+
+    .hero-left h1 {
+        font-size: 36px;
+    }
+
+    .content {
+        padding: 30px 6%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero img {
+        margin-top: 20px;
+    }
+
+    .hero-left h1 {
+        font-size: 32px;
+    }
+
+    .hero-left p {
+        font-size: 16px;
+    }
+
+    .btn-primary {
+        padding: 10px 18px;
+        font-size: 15px;
+    }
+
+    .content h2 {
+        font-size: 26px;
+    }
+
+    .content p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-left h1 {
+        font-size: 28px;
+    }
+
+    .hero-left p {
+        font-size: 15px;
+    }
+
+    .content h2 {
+        font-size: 22px;
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+
+    .btn-primary {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="nav-container">
+        <div class="logo">
+            <span class="logo-blue">Simply</span><span class="logo-orange">Voting</span>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-left">
+        <h1>Secure Voting for <span>Colleges & Schools</span></h1>
+        <p>
+            Elect student leaders, class representatives, and committee members
+            with a secure and user-friendly online voting platform.
+        </p>
+        <a href="online_voting.html" class="btn-primary">Start Demo</a>
+    </div>
+
+    <img src="https://www.simplyvoting.com/wp-content/uploads/2025/04/Managed-Election-2.png.webp" alt="Voting Image">
+</section>
+
+<div class="content">
+    <h2>Perfect for Student Elections</h2>
+    <p>
+        Colleges and schools often need reliable voting systems for student councils, clubs,
+        academic committees, and event decisions.
+    </p>
+    <p>
+        Our platform ensures fair results, easy voter access, and a smooth voting experience
+        across both mobile and desktop devices.
+    </p>
+</div>
+
+</body>
+</html>

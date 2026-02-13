@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voting Results</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:#eef2ff;
+    font-family:'Inter',sans-serif;
+}
+
+h1{
+    text-align:center;
+    margin:30px 10px;
+    font-size:32px;
+}
+
+.results-box{
+    width:90%;
+    max-width:700px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.1);
+}
+
+.result{
+    display:flex;
+    justify-content:space-between;
+    padding:14px 0;
+    border-bottom:1px solid #ccc;
+    font-size:20px;
+}
+
+.result:last-child{
+    border-bottom:none;
+}
+
+.back{
+    display:block;
+    text-align:center;
+    margin-bottom:30px;
+    color:#2563eb;
+    text-decoration:none;
+    font-size:18px;
+}
+
+/* Mobile */
+@media(max-width:600px){
+    h1{
+        font-size:26px;
+    }
+
+    .result{
+        font-size:17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Voting Results</h1>
+
+<div class="results-box">
+    <div class="result">
+        <span>Team A</span>
+        <span>16 votes</span>
+    </div>
+    <div class="result">
+        <span>Team B</span>
+        <span>13 votes</span>
+    </div>
+    <div class="result">
+        <span>Team C</span>
+        <span>25 votes</span>
+    </div>
+</div>
+
+<a href="online_voting.html" class="back">Back to Voting</a>
+
+</body>
+</html>

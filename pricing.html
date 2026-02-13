@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simply Voting - Pricing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter",sans-serif;
+}
+
+body{
+    background:#f4f6fa;
+    padding-top:90px;
+}
+
+/* Navbar */
+header{
+    background:white;
+    padding:18px 0;
+    border-bottom:1px solid #e8e8e8;
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:10;
+}
+
+.nav-container{
+    width:90%;
+    max-width:1200px;
+    display:flex;
+    align-items:center;
+    margin:auto;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:700;
+}
+
+.logo-blue{color:#0066ff;}
+.logo-orange{color:#ff6600;}
+
+/* Title */
+.title{
+    text-align:center;
+    margin:40px 15px;
+}
+
+.title h1{
+    font-size:38px;
+    font-weight:700;
+}
+
+.title p{
+    color:#666;
+    font-size:16px;
+}
+
+/* Pricing Section */
+.pricing-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#fff;
+    width:300px;
+    padding:30px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    border-top:6px solid transparent;
+    transition:0.4s;
+}
+
+.card h2{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:36px;
+    font-weight:700;
+    color:#0066ff;
+    margin-bottom:20px;
+}
+
+ul{
+    list-style:none;
+    text-align:left;
+}
+
+ul li{
+    padding:8px 0;
+    font-size:14px;
+    border-bottom:1px solid #eee;
+}
+
+button{
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#0066ff;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* Highlight */
+.popular{
+    border-top-color:#ff6600;
+}
+
+footer{
+    text-align:center;
+    padding:25px 10px;
+    color:#777;
+}
+
+/* 📱 Mobile */
+@media (max-width:768px){
+    .title h1{
+        font-size:30px;
+    }
+
+    .card{
+        width:100%;
+        max-width:350px;
+    }
+}
+
+/* 📱 Small Mobile */
+@media (max-width:480px){
+    .logo{
+        font-size:22px;
+    }
+
+    .title h1{
+        font-size:26px;
+    }
+
+    .price{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav-container">
+      <div class="logo">
+          <span class="logo-blue">Simply</span>
+          <span class="logo-orange">Voting</span>
+      </div>
+  </div>
+</header>
+
+<div class="title">
+    <h1>Pricing</h1>
+    <p>Choose the plan that fits your organization.</p>
+</div>
+
+<div class="pricing-container">
+
+    <div class="card">
+        <h2>Basic</h2>
+        <p class="price">₹999</p>
+        <ul>
+            <li>Up to 100 voters</li>
+            <li>Basic Reporting</li>
+            <li>Email Support</li>
+            <li>Secure Login</li>
+        </ul>
+        <button>Get Started</button>
+    </div>
+
+    <div class="card popular">
+        <h2>Standard</h2>
+        <p class="price">₹2,499</p>
+        <ul>
+            <li>Up to 500 voters</li>
+            <li>Vote Analytics</li>
+            <li>Priority Support</li>
+            <li>Admin Panel</li>
+        </ul>
+        <button>Choose Standard</button>
+    </div>
+
+    <div class="card">
+        <h2>Enterprise</h2>
+        <p class="price">Custom</p>
+        <ul>
+            <li>Unlimited Voters</li>
+            <li>Dedicated Server</li>
+            <li>Custom Branding</li>
+            <li>24/7 Support</li>
+        </ul>
+        <button>Contact Sales</button>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Simply Voting Pricing
+</footer>
+
+</body>
+</html>

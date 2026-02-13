@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Voting System - Documentation</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #f4f6fa;
+    color: #333;
+    line-height: 1.6;
+    padding-top: 80px;
+}
+
+/* NAVBAR */
+header {
+    background: white;
+    padding: 18px 0;
+    border-bottom: 1px solid #e6e6e6;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.logo-blue {
+    color:#0066ff;
+}
+.logo-orange {
+    color:#ff6600;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    margin-bottom: 35px;
+    padding: 0 10px;
+}
+
+.title h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #1b1b1b;
+}
+
+.title p {
+    font-size: 16px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Container */
+.doc-container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* Sections */
+.section {
+    margin-bottom: 32px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #ececec;
+}
+
+.section h2 {
+    font-size: 26px;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+}
+
+.section p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+ul {
+    margin-left: 23px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: #444;
+}
+
+/* Highlight */
+.highlight-box {
+    background: #f1f7ff;
+    padding: 18px;
+    border-left: 5px solid #0066ff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #777;
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .doc-container {
+        padding: 25px;
+        margin: 20px;
+    }
+
+    .title h1 {
+        font-size: 32px;
+    }
+
+    .section h2 {
+        font-size: 22px;
+    }
+
+    .section p, li {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .doc-container {
+        padding: 20px;
+        margin: 15px;
+    }
+
+    .title h1 {
+        font-size: 28px;
+    }
+
+    .title p {
+        font-size: 14px;
+    }
+
+    .section h2 {
+        font-size: 20px;
+    }
+
+    .highlight-box {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 70px;
+    }
+
+    .title h1 {
+        font-size: 24px;
+    }
+
+    .doc-container {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    .section h2 {
+        font-size: 18px;
+    }
+
+    .section p, li {
+        font-size: 13px;
+    }
+
+    .highlight-box {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-container">
+        <div class="logo">
+            <span class="logo-blue">Simply</span><span class="logo-orange">Voting</span>
+        </div>
+    </div>
+</header>
+
+<div class="title">
+    <h1>Online Voting System</h1>
+    <p>Project Documentation</p>
+</div>
+
+<div class="doc-container">
+
+    <div class="section">
+        <h2>1. Introduction</h2>
+        <p>The Online Voting System is a web-based platform that allows users to cast their votes securely without visiting a physical polling station.</p>
+    </div>
+
+    <div class="section">
+        <h2>2. Objective</h2>
+        <p>The main goals of this project are:</p>
+        <ul>
+            <li>Secure and user-friendly system</li>
+            <li>Prevent duplicate voting</li>
+            <li>Remote accessibility</li>
+            <li>Display real-time count</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>3. Features</h2>
+        <ul>
+            <li>User Registration & Login</li>
+            <li>Secure Voting</li>
+            <li>Admin Panel</li>
+            <li>Real-time Counts</li>
+            <li>Encrypted Data</li>
+            <li>Responsive UI</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>4. System Requirements</h2>
+        <div class="highlight-box">
+            <strong>Frontend:</strong> HTML, CSS <br>
+            <strong>Backend:</strong> PHP / Node.js <br>
+            <strong>Database:</strong> MySQL
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>5. How It Works</h2>
+        <ul>
+            <li>User registers</li>
+            <li>User logs in</li>
+            <li>Selects candidate</li>
+            <li>Vote stored encrypted</li>
+            <li>Admin views counts</li>
+            <li>Results displayed</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>6. Security Measures</h2>
+        <ul>
+            <li>Encrypted storage</li>
+            <li>One-time validation</li>
+            <li>Hashed passwords</li>
+            <li>Session-based login</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>7. Conclusion</h2>
+        <p>The Online Voting System modernizes elections and ensures transparency, security, and convenience.</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Online Voting System
+</footer>
+
+</body>
+</html>

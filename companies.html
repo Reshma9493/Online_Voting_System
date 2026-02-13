@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Companies - Simply Voting</title>
+
+<style>
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #f7f9fc;
+}
+
+/* Header */
+header {
+    background: white;
+    padding: 18px 0;
+    border-bottom: 1px solid #e0e0e0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.logo-blue {
+    color: #0066ff;
+}
+
+.logo-orange {
+    color: #ff7a00;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8%;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-text span {
+    color: #0066ff;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #0066ff;
+    padding: 12px 22px;
+    color: white;
+    font-weight: 600;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Hero Image */
+.hero img {
+    flex: 1;
+    min-width: 280px;
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
+
+/* Content Section */
+.content-section {
+    padding: 60px 10%;
+    background: white;
+    margin: 20px 8%;
+    border-radius: 10px;
+    max-width: 1000px;
+}
+
+.content-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.content-section p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .hero {
+        padding: 40px 6%;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .content-section {
+        padding: 40px 6%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero img {
+        margin-top: 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    .btn-primary {
+        padding: 10px 18px;
+        font-size: 15px;
+    }
+
+    .content-section h2 {
+        font-size: 26px;
+    }
+
+    .content-section p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .content-section h2 {
+        font-size: 22px;
+    }
+
+    .content-section p {
+        font-size: 14px;
+    }
+
+    .btn-primary {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="nav-container">
+        <div class="logo">
+            <span class="logo-blue">Simply</span><span class="logo-orange">Voting</span>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Online Voting for <span>Companies</span></h1>
+        <p>
+            Conduct secure, transparent, and high-turnout corporate elections with Simply Voting.
+            Designed for large and small companies.
+        </p>
+        <a href="online_voting.html" class="btn-primary">Try it Free</a>
+    </div>
+
+    <img src="https://www.simplyvoting.com/wp-content/uploads/2025/04/Managed-Election-2.png.webp" alt="Voting Image">
+</section>
+
+<div class="content-section">
+    <h2>Why Companies Choose Us</h2>
+    <p>
+        Companies rely on our platform to conduct secure internal elections such as
+        board member voting, leadership elections, employee polls, and decision votes.
+        Our encrypted system ensures accurate results and voter anonymity.
+    </p>
+    <p>
+        Whether you are a startup or a multinational organization, Simply Voting
+        provides scalability, security, and ease of use for all corporate voting needs.
+    </p>
+</div>
+
+</body>
+</html>

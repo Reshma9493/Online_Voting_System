@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Voting</title>
+
+<style>
+body{
+    margin:0;
+    background:#f5f7fa;
+    font-family:Inter,sans-serif;
+}
+h1{
+    text-align:center;
+    margin:30px;
+}
+.container{
+    max-width:1000px;
+    margin:auto;
+    display:flex;
+    gap:20px;
+    padding:15px;
+}
+.team-card{
+    background:#fff;
+    flex:1;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+.team-card img{
+    width:100%;
+    border-radius:10px;
+}
+.btn-vote{
+    display:block;
+    margin-top:15px;
+    background:#2563eb;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .container{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Online Voting - Choose Your Team</h1>
+
+<div class="container">
+    <div class="team-card">
+        <img src="Team1.jpeg">
+        <h2>Team A</h2>
+        <a href="thankyou.html" class="btn-vote">Vote Team A</a>
+    </div>
+
+    <div class="team-card">
+        <img src="Team2.jpeg">
+        <h2>Team B</h2>
+        <a href="thankyou.html" class="btn-vote">Vote Team B</a>
+    </div>
+
+    <div class="team-card">
+        <img src="Team3.png">
+        <h2>Team C</h2>
+        <a href="thankyou.html" class="btn-vote">Vote Team C</a>
+    </div>
+</div>
+
+</body>
+</html>
